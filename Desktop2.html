@@ -1,0 +1,282 @@
+<?php
+// Editable content section — change anything here easily.
+$profile_image = "images/profile.jpg";
+$polaroid1 = "images/polaroid1.jpg";
+$polaroid2 = "images/polaroid2.jpg";
+$drink_image = "images/drink.jpg";
+$dish_image = "images/dish.jpg";
+$music_embed = "https://open.spotify.com/embed/artist/6ueGR6SWhUJfvEhqkvMsVs?utm_source=generator";
+$movie1 = "images/theclique.jpg";
+$movie2 = "images/wildchild.jpg";
+$movie3 = "images/meangirls.jpg";
+
+$favorite_colors = ["#000000", "#ffffff", "#c5b2f3", "#f5b8e4"];
+$note = "NOTE: these Polaroid photos were taken with me; they didn’t come from the internet or any websites.";
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #3a166d;
+  color: white;
+  overflow-x: hidden;
+}
+header {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+header a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 600;
+}
+h1 {
+  position: absolute;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  margin-top: 240px;
+  bottom: 330px;
+  right: 475px;
+}
+.subtitle {
+  position: absolute;
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 50px;
+  margin-top: -60px;
+  color: #d3b6ff;
+  bottom: 330px;
+  right: 550px;
+}
+.profile-pic{
+  position: absolute;
+  display: block;
+  margin: 20px auto;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid black;
+  object-fit: cover;
+  bottom: 145px;
+  right: 530px;
+}
+.section {
+  position: absolute;
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  
+}
+
+/* Favorite colors */
+.colors {
+  position: absolute;
+  top: 60px;
+  left: 40px;
+  border: 8px;
+  
+}
+.color-box {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  border: 5px solid white;
+  margin-right: 5px;
+  margin-top: 10px;
+  border: 80px;
+}
+
+/* Polaroids */
+.polaroids {
+  top: 170px;
+  left: 40px;
+}
+.polaroids img {
+  width: 160px;
+  border: 8px solid white;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  transform: rotate(-5deg);
+  margin: 0px;
+}
+.note {
+  position: absolute;
+  top: 440px;
+  left: 40px;
+  width: 300px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: white;
+  bottom: 50px;
+}
+
+/* Drinks and dishes */
+.drinks {
+  position: absolute;
+  top: 50px;
+  right: 70px;
+  text-align: right;
+  
+}
+.drinks img {
+  
+
+  width: 150px;
+  border: 6px solid white;
+  margin: 5px;
+  transform: rotate(5deg);
+  right: 50px;
+  
+}
+
+/* Hobbies */
+.hobbies {
+  position: absolute;
+  bottom: 40px;
+  left: 5px;
+  bottom: -220px;
+  
+}
+.hobbies img {
+  width: 160px;
+  border-radius: 12px;
+  margin: 5px;
+}
+
+/* Music */
+.music { 
+  position: absolute;
+  top: 250px;
+  right: 60px;
+  width: 300px;
+  text-align: right;
+  bottom: 100px;
+}
+.music iframe {
+  border-radius: 12px;
+  width: 100%;
+  height: 200px;
+}
+
+/* Movies */
+.movies {
+  position: absolute;
+  
+  right: 60px;
+  text-align: right;
+  bottom: -150px;
+  right: 10px;
+}
+.movies img {
+  width: 150px;
+  border: 8px solid white;
+  margin: 8px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  transform: rotate(2deg);
+}
+.brown {
+  position: absolute;
+  width: 30px;
+  border: 2px solid white;
+}
+.lavender{
+  position: absolute;
+  width: 30px;
+  border: 2px solid white;
+  right: 60px;
+}.black{
+  position: absolute;
+  width: 30px;
+  border: 2px solid white;
+  right: 75px;
+  bottom: -50px;
+}
+.white{
+  position: absolute;
+  width: 30px;
+  border: 2px solid white;
+  right: 10px;
+}
+.pink{
+  position: absolute;
+  width: 30px;
+  border: 2px solid white;
+  right: 25px;
+  bottom: -50px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html">HOME</a>
+  <a href="#">ABOUT ME</a>
+  <a href="Desktop3.html">BACKGROUND</a>
+</header>
+
+<div class="section colors">
+  <div>my favorite colors:</div>
+  
+  
+  <img src="brown.png" class="brown">
+  <img src="lavender.jpg" class="lavender">
+  <img src="black.webp" class="black">
+  <img src="white.jpg" class="white">
+  <img src="pink.jpg" class="pink">
+  
+  
+  
+</div>
+
+<div class="section polaroids">
+  <div>Polaroids</div>
+  <img src="20220107_174301180.jpg" alt="Polaroid 1">
+  <img src="received_1560394264712364.jpeg" alt="Polaroid 2">
+</div>
+
+<div class="section note">
+  <strong>NOTE:</strong> 
+  <p>these polaroid photos were taken with me: they didnt come from the internet or any websites.</p>
+</div>
+
+<h1>About me</h1>
+<div class="subtitle">About me</div>
+<img src="Gemini_Generated_Image_6fisgk6fisgk6fis-removebg-preview.png" alt="Profile" class="profile-pic">
+
+<div class="section drinks">
+  <div>favorite drinks & dish</div>
+  <img src="milktea.jpg" alt="Drink">
+  <img src="image.png" alt="Dish">
+</div>
+
+
+</div>
+
+<div class="section movies">
+  <div>my favorite movies</div>
+  <img src="0b8562127c0ef7a8d89cd7e474208830.jpg" alt="The Clique">
+  <img src="c5c67a96173f0e04e0c9b0ce4ee5ef85.jpg" alt="Wild Child">
+  <img src="e52b253e89fe652aa579d216d946e1e9.jpg">
+</div>
+
+<div class="section hobbies">
+  <div>my hobbies</div>
+  <img src="b364f31fc5a34d8cfb26742b907ec0f9-removebg-preview.png" alt="Chess">
+  <img src="20240210_125809004-removebg-preview.png" alt="Flowers">
+  <img src="20240225_162846479-removebg-preview.png" alt="Chocolate">
+</div>
+
+</body>
+</html>
